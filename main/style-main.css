@@ -1,0 +1,117 @@
+
+/*Fonts from https://fonts.google.com*/
+@import url('https://fonts.googleapis.com/css2?family=Swanky+and+Moo+Moo&display=swap');
+
+*, *::before, *::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-size: 25px;
+    text-decoration: none;
+    font-family: "Swanky and Moo Moo", cursive;
+    font-weight: 1000;
+    font-style: normal;
+
+}
+:root{
+    --main-dark: #1d1f27;
+    --main-light: #8d99ae;
+    --main-white: #edf2f4;
+    --accent-one: #ef233c;
+    --accent-two: #d90429;
+
+}
+::selection{
+    color: #ffd60a;
+    background: #000814;
+}
+main{
+    height: 100vh;
+    width: 100%;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    grid-template-columns: 1fr 1fr;
+}
+header{
+    height: 10vh;
+    grid-column: 1/-1;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    background: var(--main-white);
+    color: var(--accent-one);
+}
+header h1{
+    font-size: 3em;
+    justify-self: center;
+    align-self: center;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+
+}
+
+
+nav{
+    height: 100%;
+    max-height: 90vh;
+    grid-column: 1/-1;
+    display: flex;
+    flex-direction: column;
+    background: var(--main-light);
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+}
+nav::-webkit-scrollbar {
+    display: none;
+}
+nav .chat-option {
+    width: 35%;
+    height: 15vh;
+    background: var(--main-white);
+    padding: 2vh 0 2vh 2vh;
+    border-width: 0 1px 1px 1px;
+    border-color: var(--main-dark);
+    border-style: solid;
+    border-radius: 0 10px 10px 0;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-rows: 1fr auto;
+    column-gap: 2vh;
+}
+nav .chat-option:first-child{
+    border: 1px solid var(--main-dark)
+}
+nav .chat-option h2{
+    color: var(--main-dark);
+    align-self: center;
+    justify-self: flex-start;
+    font-size: 1.5em;
+
+}
+nav .chat-option .pfp{
+    height: 7.5vh;
+    width: 7.5vh;
+    background: black;
+    border-radius: 100%;
+    color: white;
+    place-content: center;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+
+}
+nav .chat-option p{
+    grid-column: 2/2;
+}
+nav .chat-option .user-chat-options{
+    justify-self: center;
+    align-self: center;
+    margin-right: 5vh;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+}
+
